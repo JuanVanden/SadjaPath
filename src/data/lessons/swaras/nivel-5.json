@@ -1,0 +1,84 @@
+{
+  "id": "swaras-5",
+  "title": "Nivel 5: Aroh (आरोह)",
+  "description": "Aprende patrones ascendentes de 3 notas",
+  "level": 5,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "intermediate",
+  "estimatedTime": "8 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "🎼 ¿Qué son las Paltas?",
+      "skippable": true,
+      "content": [
+        "## Paltas - Patrones Melódicos",
+        "Las **paltas** son secuencias o patrones de notas que se usan para practicar y desarrollar fluidez melódica.",
+        "",
+        "Son ejercicios fundamentales en la música clásica india que ayudan a:",
+        "- Memorizar los nombres de las notas",
+        "- Desarrollar velocidad y precisión",
+        "- Internalizar los movimientos melódicos",
+        "",
+        "Las paltas más comunes son de 3 notas consecutivas."
+      ]
+    },
+    {
+      "type": "theory",
+      "title": "⬆️ Aroh (आरोह) - Ascendente",
+      "skippable": true,
+      "content": [
+        "## Aroh - Movimiento Ascendente",
+        "**Aroh** significa subir o ascender en la escala.",
+        "",
+        "Las paltas en Aroh son:",
+        "- Pa Dha Ni",
+        "- Dha Ni Sa",
+        "- Ni Sa Re",
+        "- Sa Re Ga",
+        "- Re Ga Ma",
+        "",
+        "Cada palta comienza donde terminó la anterior, creando un movimiento continuo hacia arriba desde Pa (grave) hasta Ma (agudo)."
+      ],
+      "audioSequence": [0, 1, 2, 1, 2, 3, 2, 3, 4, 3, 4, 5, 4, 5, 6],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Pa Dha Ni",
+      "sequence": [0, 1, 2],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Primera palta en Aroh."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Dha Ni Sa",
+      "sequence": [1, 2, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Continuando hacia arriba."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ni Sa Re",
+      "sequence": [2, 3, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Subiendo por la escala."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Sa Re Ga",
+      "sequence": [3, 4, 5],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Palta fundamental."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Re Ga Ma",
+      "sequence": [4, 5, 6],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Has dominado las paltas ascendentes."
+    }
+  ]
+}

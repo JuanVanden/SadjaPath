@@ -1,0 +1,142 @@
+{
+  "id": "swaras-4",
+  "title": "Nivel 4: Reconocimiento de Notas",
+  "description": "Identifica y toca notas individuales y pares",
+  "level": 4,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "intermediate",
+  "estimatedTime": "10 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "🎯 Reconocimiento de Notas Individuales",
+      "content": [
+        "## Práctica de Reconocimiento",
+        "Ahora vamos a practicar reconocer y tocar notas específicas.",
+        "",
+        "Te diremos el nombre de la nota y tú la tocarás en el teclado.",
+        "",
+        "**Recuerda la posición de las teclas:**",
+        "```",
+        "Sa  Re  Ga  Ma  Pa  Dha  Ni  SA",
+        " 1   2   3   4   5   6    7   8",
+        "```",
+        "",
+        "**¡Prueba algo especial!** 🎤",
+        "Mantén presionada una tecla para que el sonido continúe...",
+        "...y si te animas, ¡canta sobre la nota! Tu voz también es un instrumento.",
+        "Además, te ayudará a memorizar los nombres de cada swara.",
+        "",
+        "Usa los números del teclado o haz clic en las teclas."
+      ],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Sa (1)",
+      "sequence": [0],
+      "thaat": "Bilawal",
+      "explanation": "¡Correcto! Sa es la nota fundamental."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Pa (5)",
+      "sequence": [4],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Pa es la quinta nota."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ma (4)",
+      "sequence": [3],
+      "thaat": "Bilawal",
+      "explanation": "¡Correcto! Ma es la cuarta nota."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Dha (6)",
+      "sequence": [5],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Dha es la sexta nota."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Re (2)",
+      "sequence": [1],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Re es la segunda nota."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ni (7)",
+      "sequence": [6],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Ni es la séptima nota."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ga (3)",
+      "sequence": [2],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Ga es la tercera nota."
+    },
+    {
+      "type": "theory",
+      "title": "🎼 Secuencias de 2 Notas",
+      "content": [
+        "## Combinaciones de 2 Notas",
+        "Ahora tocarás pares de notas consecutivas.",
+        "",
+        "Presta atención al nombre de ambas notas y tócalas en orden.",
+        "",
+        "Estas secuencias cortas te ayudarán a memorizar las posiciones."
+      ],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Sa Re (1-2)",
+      "sequence": [0, 1],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! El comienzo de la escala."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Re Ga (2-3)",
+      "sequence": [1, 2],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Re Ga es un movimiento muy común."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ga Ma (3-4)",
+      "sequence": [2, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Conectando el centro."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ma Pa (4-5)",
+      "sequence": [3, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Ma Pa cruza el centro de la escala."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Pa Dha (5-6)",
+      "sequence": [4, 5],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Pa Dha conecta las notas altas."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Dha Ni (6-7)",
+      "sequence": [5, 6],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Has dominado las secuencias de 2 notas."
+    }
+  ]
+}
+

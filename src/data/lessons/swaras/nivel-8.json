@@ -1,0 +1,89 @@
+{
+  "id": "swaras-8",
+  "title": "Nivel 8: Secuencias Completas",
+  "description": "Domina secuencias de 3 notas consecutivas",
+  "level": 8,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "intermediate",
+  "estimatedTime": "8 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "🎹 Secuencias de 3 Notas Consecutivas",
+      "content": [
+        "## Paltas Completas",
+        "Ahora combinaremos todo: tocarás 3 notas consecutivas.",
+        "",
+        "Ya conoces estas secuencias de los ejercicios anteriores.",
+        "",
+        "Este es el último nivel de Swaras Básicos.",
+        "",
+        "**Recuerda:**",
+        "```",
+        "Sa  Re  Ga  Ma  Pa  Dha  Ni  SA",
+        " 1   2   3   4   5   6    7   8",
+        "```"
+      ],
+      "audioSequence": [0, 1, 2, 3, 4, 5, 6, 7],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Sa Re Ga (1-2-3)",
+      "sequence": [0, 1, 2],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! La palta fundamental."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Re Ga Ma (2-3-4)",
+      "sequence": [1, 2, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Subiendo por el registro bajo."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ga Ma Pa (3-4-5)",
+      "sequence": [2, 3, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Has tocado el centro de la escala."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ma Pa Dha (4-5-6)",
+      "sequence": [3, 4, 5],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Transición hacia las notas altas."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Pa Dha Ni (5-6-7)",
+      "sequence": [4, 5, 6],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! El registro alto."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Dha Ni SA (6-7-8)",
+      "sequence": [5, 6, 7],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Llegando al Sa superior."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ni Dha Pa (7-6-5) - Descendente",
+      "sequence": [6, 5, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Bajando por la escala."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Toca: Ma Ga Re (4-3-2) - Descendente",
+      "sequence": [3, 2, 1],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Has completado todos los niveles de Swaras Básicos. ¡Felicitaciones! 🎉"
+    }
+  ]
+}

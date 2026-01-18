@@ -1,0 +1,100 @@
+{
+  "id": "swaras-2",
+  "title": "Swaras Básicos - Nivel 2",
+  "description": "Aprende Pa Dha Ni en Bilawal",
+  "level": 2,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "beginner",
+  "estimatedTime": "6 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "Completemos el Saptak",
+      "skippable": false,
+      "content": [
+        "Ya conocés Sa Re Ga Ma.",
+        "Ahora aprenderás las últimas 3 notas:",
+        "Pa - Dha - Ni"
+      ],
+      "audioSequence": [0, 1, 2],
+      "highlight": "Recordá: Pa (como Sa) es inmutable - nunca cambia en ningún Thaat.",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas?",
+      "swara": "Pa",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 1
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Identifica este swara",
+      "swara": "Dha",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 2
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara es este?",
+      "swara": "Ni",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 3
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas ahora?",
+      "swara": "Ma",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 0
+    },
+    {
+      "type": "theory",
+      "title": "Ahora mezcladas",
+      "skippable": false,
+      "content": [
+        "Las próximas preguntas estarán desordenadas.",
+        "¡Concentrá en el sonido!"
+      ],
+      "highlight": "Escuchá con atención cada swara.",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas?",
+      "swara": "Ni",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 3
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Identifica este swara",
+      "swara": "Dha",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 2
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara es este?",
+      "swara": "Pa",
+      "thaat": "Bilawal",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Qué nota inmutable aprendiste en esta lección?",
+      "options": ["Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 1,
+      "explanation": "Pa es inmutable, como Sa. Estas dos notas nunca cambian en ningún Thaat."
+    }
+  ]
+}

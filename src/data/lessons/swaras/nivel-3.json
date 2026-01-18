@@ -1,0 +1,88 @@
+{
+  "id": "swaras-3",
+  "title": "Swaras Básicos - Nivel 3",
+  "description": "Domina las 7 swaras en Bilawal",
+  "level": 3,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "beginner",
+  "estimatedTime": "7 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "¡Desafío final!",
+      "skippable": false,
+      "content": [
+        "Ahora deberás identificar cualquiera de las 7 swaras.",
+        "Escucha la escala completa una vez más:"
+      ],
+      "audioSequence": [3, 4, 5, 6, 0, 1, 2, 3],
+      "highlight": "Este es el nivel avanzado - ¡demuestra lo que aprendiste!",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas?",
+      "swara": "Sa",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 0
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Identifica este swara",
+      "swara": "Pa",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 4
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara es este?",
+      "swara": "Ga",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 2
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas?",
+      "swara": "Dha",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 5
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Identifica este swara",
+      "swara": "Re",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 1
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara es este?",
+      "swara": "Ni",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 6
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Último desafío",
+      "swara": "Ma",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni"],
+      "correctIndex": 3
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En el Thaat Bilawal, ¿todas las notas son Shuddha (puras)?",
+      "options": ["Sí, todas", "No, algunas son Komal", "Solo Sa y Pa", "Depende del raga"],
+      "correctIndex": 0,
+      "explanation": "Bilawal usa todas las notas Shuddha (naturales), por eso es similar a la escala mayor occidental."
+    }
+  ]
+}

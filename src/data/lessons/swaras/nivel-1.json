@@ -1,0 +1,95 @@
+{
+  "id": "swaras-1",
+  "title": "Swaras Básicos - Nivel 1",
+  "description": "Aprende Sa Re Ga Ma en Bilawal",
+  "level": 1,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "beginner",
+  "estimatedTime": "5 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "Bienvenido a las Swaras",
+      "skippable": true,
+      "content": [
+        "Las escalas en la música clásica de la India se llaman Thaat (थाट).",
+        "Un Thaat es un conjunto de 7 notas que forman la base melódica de los ragas.",
+        "Comenzaremos con el Thaat Bilawal, el más básico."
+      ],
+      "highlight": "Existen 10 Thaats principales en el sistema Bhatkhande.",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "theory",
+      "title": "El primer Swara: Sadja (Sa)",
+      "skippable": true,
+      "content": [
+        "La primera nota se llama Sadja (सा), y significa literalmente 'el que da nacimiento a seis'.",
+        "Es la nota fundamental, el punto de referencia de toda la escala."
+      ],
+      "highlight": "Sa y Pa son las únicas notas inmutables (achal) - nunca cambian en ningún Thaat.",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "theory",
+      "title": "¡Practiquemos!",
+      "skippable": false,
+      "content": [
+        "Comenzaremos con las primeras 4 swaras:",
+        "Sa - Re - Ga - Ma",
+        "Escucha con atención cada sonido y trata de identificarlo."
+      ],
+      "audioSequence": [3, 4, 5, 6],
+      "highlight": "¡No te preocupes si te equivocas! La práctica hace al maestro.",
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas?",
+      "swara": "Sa",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma"],
+      "correctIndex": 0
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara escuchas ahora?",
+      "swara": "Re",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma"],
+      "correctIndex": 1
+    },
+    {
+      "type": "audio_recognition",
+      "question": "Identifica este swara",
+      "swara": "Ga",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma"],
+      "correctIndex": 2
+    },
+    {
+      "type": "audio_recognition",
+      "question": "¿Qué swara es este?",
+      "swara": "Ma",
+      "thaat": "Bilawal",
+      "options": ["Sa", "Re", "Ga", "Ma"],
+      "correctIndex": 3
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Cuál es el primer swara del saptak?",
+      "options": ["Sa", "Re", "Ga", "Ma"],
+      "correctIndex": 0,
+      "explanation": "Sa (Sadja) es el primer swara y la nota fundamental."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "¿Te acordás alguna swara que sea inmutable (que nunca cambia)?",
+      "options": ["Sa", "Re", "Ga", "Ni"],
+      "correctIndex": 0,
+      "explanation": "¡Correcto! Sa es inmutable. Pa también lo es, pero no estaba en las opciones."
+    }
+  ]
+}

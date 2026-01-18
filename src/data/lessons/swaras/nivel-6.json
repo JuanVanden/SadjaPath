@@ -1,0 +1,68 @@
+{
+  "id": "swaras-6",
+  "title": "Nivel 6: Avaroh (अवरोह)",
+  "description": "Aprende patrones descendentes de 3 notas",
+  "level": 6,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "intermediate",
+  "estimatedTime": "8 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "⬇️ Avaroh (अवरोह) - Descendente",
+      "skippable": true,
+      "content": [
+        "## Avaroh - Movimiento Descendente",
+        "**Avaroh** significa bajar o descender en la escala.",
+        "",
+        "Las paltas en Avaroh son:",
+        "- Ma Ga Re",
+        "- Ga Re Sa",
+        "- Re Sa Ni",
+        "- Sa Ni Dha",
+        "- Ni Dha Pa",
+        "",
+        "El movimiento descendente baja desde Ma (agudo) hasta Pa (grave), el camino opuesto al Aroh."
+      ],
+      "audioSequence": [6, 5, 4, 5, 4, 3, 4, 3, 2, 3, 2, 1, 2, 1, 0],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ma Ga Re",
+      "sequence": [6, 5, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Empezamos a descender."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ga Re Sa",
+      "sequence": [5, 4, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Descendiendo al Sa."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Re Sa Ni",
+      "sequence": [4, 3, 2],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Cruzando al Ni grave."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Sa Ni Dha",
+      "sequence": [3, 2, 1],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Bajando más."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ni Dha Pa",
+      "sequence": [2, 1, 0],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Has dominado las paltas descendentes."
+    }
+  ]
+}

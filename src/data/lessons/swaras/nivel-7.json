@@ -1,0 +1,87 @@
+{
+  "id": "swaras-7",
+  "title": "Nivel 7: Terceras",
+  "description": "Domina intervalos de tercera - Saltos melódicos",
+  "level": 7,
+  "category": "swaras",
+  "icon": "🎵",
+  "thaat": "Bilawal",
+  "difficulty": "intermediate",
+  "estimatedTime": "8 minutos",
+  "exercises": [
+    {
+      "type": "theory",
+      "title": "🎵 Terceras - Intervalos",
+      "content": [
+        "## ¿Qué son las Terceras?",
+        "Las **terceras** son intervalos que saltan una nota intermedia:",
+        "",
+        "**Terceras Aroh (ascendentes):**",
+        "- Sa - Ga",
+        "- Re - Ma",
+        "- Ma - Dha",
+        "- Pa - Ni",
+        "- Dha - SA",
+        "",
+        "**Terceras Avaroh (descendentes):**",
+        "- Ga - Sa",
+        "- Ma - Re",
+        "- Ni - Pa",
+        "- SA - Dha",
+        "",
+        "Las terceras crean un sonido armónico y ayudan a desarrollar saltos melódicos."
+      ],
+      "audioSequence": [0, 2, 1, 3, 4, 6],
+      "thaat": "Bilawal"
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Sa Ga - Tercera Aroh",
+      "sequence": [0, 2],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! La tercera más fundamental en Aroh."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Re Ma - Tercera Aroh",
+      "sequence": [1, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Otra tercera importante."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Pa Ni - Tercera Aroh",
+      "sequence": [4, 6],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Has tocado una tercera ascendente perfecta."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Dha Sa - Tercera Aroh",
+      "sequence": [1, 3],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Has tocado una tercera ascendente de Dha a Sa."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ga Sa - Tercera Avaroh",
+      "sequence": [2, 0],
+      "thaat": "Bilawal",
+      "explanation": "¡Excelente! Tercera descendente dominada."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ma Re - Tercera Avaroh",
+      "sequence": [3, 1],
+      "thaat": "Bilawal",
+      "explanation": "¡Muy bien! Bajando por terceras."
+    },
+    {
+      "type": "sequence_recognition",
+      "question": "Repite: Ni Pa - Tercera Avaroh",
+      "sequence": [6, 4],
+      "thaat": "Bilawal",
+      "explanation": "¡Perfecto! Has dominado las terceras. ¡Excelente trabajo!"
+    }
+  ]
+}

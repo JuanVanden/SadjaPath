@@ -1,0 +1,28 @@
+{
+  "name": "sadja-path",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "vite": {
+    "plugins": [
+      "@vitejs/plugin-react"
+    ],
+    "server": {
+      "port": 3000
+    }
+  }
+}

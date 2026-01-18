@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "id": "swaras",
+      "name": "Swaras",
+      "icon": "🎵",
+      "description": "Aprende las notas de la música india",
+      "lessons": [
+        {
+          "id": "swaras-1",
+          "title": "Swaras Básicos",
+          "description": "Aprende Sa Re Ga Ma",
+          "level": 1,
+          "locked": false,
+          "file": "lessons/swaras/nivel-1.json"
+        },
+        {
+          "id": "swaras-2",
+          "title": "Swaras Básicos",
+          "description": "Aprende Pa Dha Ni",
+          "level": 2,
+          "locked": true,
+          "file": "lessons/swaras/nivel-2.json"
+        },
+        {
+          "id": "swaras-3",
+          "title": "Swaras Básicos",
+          "description": "Domina las 7 swaras",
+          "level": 3,
+          "locked": true,
+          "file": "lessons/swaras/nivel-3.json"
+        },
+        {
+          "id": "swaras-4",
+          "title": "Reconocimiento",
+          "description": "Notas individuales y pares",
+          "level": 4,
+          "locked": true,
+          "file": "lessons/swaras/nivel-4.json"
+        },
+        {
+          "id": "swaras-5",
+          "title": "Aroh - Ascendente",
+          "description": "Patrones ascendentes de 3 notas",
+          "level": 5,
+          "locked": true,
+          "file": "lessons/swaras/nivel-5.json"
+        },
+        {
+          "id": "swaras-6",
+          "title": "Avaroh - Descendente",
+          "description": "Patrones descendentes de 3 notas",
+          "level": 6,
+          "locked": true,
+          "file": "lessons/swaras/nivel-6.json"
+        },
+        {
+          "id": "swaras-7",
+          "title": "Terceras",
+          "description": "Saltos melódicos",
+          "level": 7,
+          "locked": true,
+          "file": "lessons/swaras/nivel-7.json"
+        },
+        {
+          "id": "swaras-8",
+          "title": "Secuencias Completas",
+          "description": "Domina las paltas",
+          "level": 8,
+          "locked": true,
+          "file": "lessons/swaras/nivel-8.json"
+        }
+      ]
+    },
+    {
+      "id": "ragas",
+      "name": "Ragas",
+      "icon": "🎼",
+      "description": "Explora las melodías clásicas",
+      "lessons": []
+    },
+    {
+      "id": "talas",
+      "name": "Talas",
+      "icon": "🥁",
+      "description": "Domina los ritmos",
+      "lessons": []
+    }
+  ]
+}
